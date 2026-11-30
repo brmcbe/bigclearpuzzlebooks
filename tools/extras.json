@@ -470,5 +470,49 @@
   "seasonal": true,
   "season": "newyear",
   "theme": "new-year-free"
+ },
+ {
+  "key": "christmas-8",
+  "book": "christmas",
+  "slug": "christmas-holiday-baking-word-search",
+  "puzzle_title": "Holiday Baking",
+  "pdf": "free-large-print-christmas-8-word-search.pdf",
+  "title": "Free Printable Large Print Christmas Word Search: Holiday Baking",
+  "h1": "Free large-print Christmas word search: Holiday Baking",
+  "intro": "Fruitcake, fudge, stollen and pie crust: a big, easy-to-read \"Holiday Baking\" word search for seniors, memory care groups and Christmas parties. One puzzle per page with the solution."
+ },
+ {
+  "key": "sudoku-easy-5",
+  "book": null,
+  "slug": "easy-sudoku-large-print-printable-5",
+  "puzzle_title": "Easy Sudoku 5",
+  "pdf": "free-large-print-sudoku-easy-5.pdf",
+  "sudoku": true,
+  "level": "Easy",
+  "title": "Easy Sudoku Large Print #5: Free Printable with Answers",
+  "h1": "Easy sudoku large print #5",
+  "intro": "A fifth easy sudoku with big numbers for beginners and seniors: one puzzle per page with the solution."
+ },
+ {
+  "key": "winter-8",
+  "book": "winter",
+  "slug": "winter-sledding-hill-word-search",
+  "puzzle_title": "The Sledding Hill",
+  "pdf": "free-large-print-winter-8-word-search.pdf",
+  "title": "Free Printable Large Print Winter Word Search: The Sledding Hill",
+  "h1": "Free large-print winter word search: The Sledding Hill",
+  "intro": "Sleds, saucers and toboggans: a big, easy-to-read \"Sledding Hill\" winter word search for seniors, memory care groups and snow-day reminiscing. One puzzle per page with the solution."
+ },
+ {
+  "key": "sudoku-medium-4",
+  "book": null,
+  "slug": "medium-sudoku-printable-large-print-4",
+  "puzzle_title": "Medium Sudoku 4",
+  "pdf": "free-large-print-sudoku-medium-4.pdf",
+  "sudoku": true,
+  "level": "Medium",
+  "title": "Medium Sudoku Large Print #4: Free Printable with Answers",
+  "h1": "Medium sudoku large print #4",
+  "intro": "A fourth free medium sudoku in extra-large print with thick box lines. One puzzle per page with the solution."
  }
 ]

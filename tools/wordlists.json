@@ -546,5 +546,33 @@
   "VISITORS",
   "LEFTOVERS",
   "QUIET"
+ ],
+ "christmas-8": [
+  "FRUITCAKE",
+  "PIE CRUST",
+  "NUTMEG",
+  "CINNAMON",
+  "CLOVES",
+  "BUTTER",
+  "FLOUR",
+  "PECANS",
+  "RAISINS",
+  "YULE LOG",
+  "STOLLEN",
+  "FUDGE"
+ ],
+ "winter-8": [
+  "SLED",
+  "TOBOGGAN",
+  "SAUCER",
+  "HILL",
+  "RUNNERS",
+  "STEER",
+  "SPEED",
+  "BUMPS",
+  "ROPE",
+  "CLIMB",
+  "SNOW PANTS",
+  "TUMBLE"
  ]
 }
