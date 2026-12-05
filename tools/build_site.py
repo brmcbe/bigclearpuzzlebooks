@@ -357,7 +357,7 @@ def footer_html():
 <div><p class="ft-h">Shop &amp; follow</p><ul><li><a href="{SHOP}">Etsy shop</a></li><li><a href="{AMAZON_AUTHOR}">Paperbacks by Callan Brooks on Amazon</a></li>
 <li><a href="https://www.pinterest.com/bigclearpuzzlebooks/">Pinterest</a></li><li><a href="mailto:hello@bigclearpuzzlebooks.com">hello@bigclearpuzzlebooks.com</a></li></ul></div>
 <div><p class="ft-h">Guides</p><ul><li><a href="/books/">All our books</a></li><li><a href="/dementia-friendly-printables/">Dementia-friendly printables</a></li>
-<li><a href="/large-print-font-size/">What font size is large print?</a></li><li><a href="/activity-directors/">For activity directors</a></li></ul></div>
+<li><a href="/large-print-font-size/">What font size is large print?</a></li><li><a href="/january-activities-for-seniors/">January activities for seniors</a></li><li><a href="/activity-directors/">For activity directors</a></li></ul></div>
 <p class="ft-note">Free printables are for personal, family, classroom and activity-group use. Please share the link, not the file.</p>
 </div></footer>"""
 
@@ -788,6 +788,7 @@ body = f"""<h1>Large-print puzzles for memory care and activity directors</h1>
 <li>Every answer is in the back, so helpers can give a hint</li>
 <li>Themes people talk about: Christmas, Winter, Bible, Hymns, 1950s & 60s Memories, Garden, Cooking & Baking</li></ul>
 <p>Planning for residents living with dementia? See our guide to <a href="/dementia-friendly-printables/">dementia-friendly printables</a>.</p>
+<p>Building next month's calendar? Use our <a href="/january-activities-for-seniors/">January activities for seniors</a> list: a theme for every week, with free printables.</p>
 {signup()}"""
 write(path + "index.html", page(path, "Large Print Word Search for Memory Care & Activity Directors",
       "Large-print word searches and sudoku for senior living, memory care and adult day programs: one puzzle per page, 21 pt letters, a facility print license.",
@@ -830,6 +831,66 @@ write(path + "index.html", page(path, "Dementia-Friendly Printable Activities: L
       graph=[{"@type": "Article", "headline": "Dementia-friendly printable activities: large-print puzzles", "url": url,
               "publisher": {"@id": f"{BASE}/#org"}, "dateModified": TODAY}, faq_ld],
       crumbs=[("Home", "/"), ("Dementia-friendly printables", None)]))
+
+# ---------- January activities for seniors (seasonal guide) ----------
+path = "january-activities-for-seniors/"; url = BASE + "/" + path; urls.append(url)
+_wx = [x for x in ws_extras if x["book"] == "winter"]
+def _lk(x): return f'<a href="/free/{x["slug"]}/">{E(x["puzzle_title"])}</a>'
+def _pick(i, pool): return _lk(pool[i % len(pool)]) if pool else '<a href="/word-search/#winter">a winter word search</a>'
+_ny = ny_extras
+JAN_WEEKS = [
+    ("Week 1: A fresh start", [
+        f"New Year's word search party: {_pick(0, _ny)}, with sparkling cider or juice",
+        "Share a favorite New Year's memory or tradition from childhood",
+        f"Group puzzle: enlarge {_pick(1, _ny)} and work it together on the table",
+        "Make a simple \"looking forward to\" card for the year ahead",
+        f"Quiet puzzle hour: {_pick(2, _ny)} or a free <a href=\"/sudoku/\">easy sudoku</a>"]),
+    ("Week 2: Cozy winter", [
+        f"Hot cocoa social with {_pick(0, _wx)}",
+        "Read a winter poem aloud and talk about the first snow people remember",
+        f"Winter word search pairs: one finds, one circles ({_pick(1, _wx)})",
+        "Mitten and scarf show-and-tell: who knitted, who still has a favorite?",
+        f"Puzzle and music afternoon: {_pick(2, _wx)} with quiet winter songs in the background"]),
+    ("Week 3: Snow days and birds", [
+        "Watch the bird feeder and keep a group tally of visitors",
+        f"Snow day memories: sledding, snow forts and snow days off school, then {_pick(3, _wx)}",
+        "Martin Luther King Jr. Day (third Monday): read a short passage from one of his speeches and talk about it",
+        f"Table puzzle challenge: {_pick(4, _wx)}, then a hard <a href=\"/sudoku/\">large-print sudoku</a> for number lovers",
+        "Paper snowflake cutting, with the best ones taped to a window"]),
+    ("Week 4: Soup, stories and planning ahead", [
+        f"Soup tasting and recipe swap, then {_pick(5, _wx)}",
+        "Kitchen memories: favorite family winter dinners",
+        f"Hymn sing and a <a href=\"/free/{SEO['hymns'][0]}/\">hymn word search</a>",
+        "Plan a February calendar together: birthdays, Valentine's cards, favorite activities",
+        f"Puzzle review day: everyone picks their favorite puzzle of the month to do again ({_pick(6, _wx)})"]),
+]
+jan_qa = [("What are good January activities for seniors?",
+           "Cozy, social and low-pressure ones: New Year's memory sharing, hot cocoa socials, bird watching, soup and recipe swaps, hymn sings, and large-print puzzles that everyone can see and finish at their own pace."),
+          ("Are the printables free?", "Yes. Every puzzle linked on this page is a free PDF: the puzzle on page 1, the answer key on page 2. Print as many copies as your group needs."),
+          ("Can we print this calendar?", "Yes. Use the Print this list button, or your browser's print command. It prints on US Letter or A4."),
+          ("Do these activities work for memory care?", "Many do. Pick the shorter word searches, work in pairs, and keep the focus on conversation, not finishing. Our Extra Easy puzzles have giant letters and only 6 to 8 words. These are social activities, not a treatment, and we make no health claims.")]
+faq_html, faq_ld = faq_block(jan_qa)
+weeks_html = "".join(f'<h2>{E(t)}</h2><ol class="jan">' + "".join(f"<li>{i}</li>" for i in items) + "</ol>" for t, items in JAN_WEEKS)
+body = f"""<h1>January activities for seniors: a printable calendar of ideas</h1>
+<p class="lead">A theme for every week of January, with five easy activities each, for senior living, memory care, adult day programs or a family visit. The puzzles are free large-print printables with answer keys.</p>
+<p class="noprint"><a class="btn" href="#" onclick="window.print();return false;">Print this list</a><a class="btn alt" href="/word-search/#winter">Free winter word searches</a><a class="btn alt" href="/word-search/#new-year">Free New Year's word searches</a></p>
+{weeks_html}
+<h2>Free printables for January</h2><div class="grid">{"".join(xcard(x) for x in _ny)}{card("winter")}{"".join(xcard(x) for x in _wx[:3])}</div>
+<h2>Tips for planning the month</h2><ul>
+<li>Mix busy days and quiet days. A puzzle hour is a good low-key slot after a party or outing.</li>
+<li>Print one copy per person plus one enlarged copy for a table group.</li>
+<li>Read the word list aloud first; the stories people share are often the best part.</li>
+<li>Keep a few <a href="/word-search/#extra-easy">Extra Easy</a> puzzles on hand for anyone who wants a gentler start.</li></ul>
+{faq_html}
+<p>More: <a href="/activity-directors/">for activity directors</a> · <a href="/dementia-friendly-printables/">dementia-friendly printables</a> · <a href="/word-search/">all {WS_N} free word searches</a> · <a href="/sudoku/">free large-print sudoku</a></p>
+<style>@media print{{header,footer,.noprint,.signup,.grid,nav{{display:none!important}}ol.jan li{{margin:.2em 0}}}}</style>
+{signup()}"""
+write(path + "index.html", page(path, "January Activities for Seniors: Printable Calendar of Ideas (Free)",
+      "January activities for seniors: a theme for every week with 20 easy ideas for senior living and memory care, plus free large-print winter and New Year's printables.",
+      body, image="/img/winter-preview.jpg", img_alt="Large print winter word search for January activities", og_type="article",
+      graph=[{"@type": "Article", "headline": "January activities for seniors: a printable calendar of ideas", "url": url,
+              "publisher": {"@id": f"{BASE}/#org"}, "dateModified": TODAY}, faq_ld],
+      crumbs=[("Home", "/"), ("January activities for seniors", None)]))
 
 # ---------- what font size is large print (answer page) ----------
 path = "large-print-font-size/"; url = BASE + "/" + path; urls.append(url)
