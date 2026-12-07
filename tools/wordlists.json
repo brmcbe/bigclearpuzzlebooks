@@ -574,5 +574,61 @@
   "CLIMB",
   "SNOW PANTS",
   "TUMBLE"
+ ],
+ "christmas-9": [
+  "TURKEY",
+  "HAM",
+  "ROAST",
+  "GRAVY",
+  "STUFFING",
+  "POTATOES",
+  "YAMS",
+  "ROLLS",
+  "RELISH",
+  "GREEN BEANS",
+  "CARVING",
+  "GOOSE"
+ ],
+ "winter-9": [
+  "SKIING",
+  "SNOWBOARD",
+  "HOCKEY",
+  "CURLING",
+  "BOBSLED",
+  "LUGE",
+  "BIATHLON",
+  "SLALOM",
+  "JUMPING",
+  "SNOWSHOES",
+  "PUCK",
+  "GOALIE"
+ ],
+ "christmas-10": [
+  "CANDY CANE",
+  "PEPPERMINT",
+  "TOFFEE",
+  "DIVINITY",
+  "BRITTLE",
+  "TRUFFLE",
+  "CARAMEL",
+  "BONBON",
+  "MARZIPAN",
+  "RIBBON CANDY",
+  "GUMDROP",
+  "NOUGAT"
+ ],
+ "winter-10": [
+  "AUGER",
+  "SHANTY",
+  "TIP UP",
+  "BAIT",
+  "MINNOW",
+  "JIG",
+  "PERCH",
+  "WALLEYE",
+  "BUCKET",
+  "HEATER",
+  "LINE",
+  "TROUT"
  ]
 }

@@ -514,5 +514,93 @@
   "title": "Medium Sudoku Large Print #4: Free Printable with Answers",
   "h1": "Medium sudoku large print #4",
   "intro": "A fourth free medium sudoku in extra-large print with thick box lines. One puzzle per page with the solution."
+ },
+ {
+  "key": "christmas-9",
+  "book": "christmas",
+  "slug": "christmas-dinner-word-search",
+  "puzzle_title": "Christmas Dinner",
+  "pdf": "free-large-print-christmas-9-word-search.pdf",
+  "title": "Free Printable Large Print Christmas Word Search: Christmas Dinner",
+  "h1": "Free large-print Christmas word search: Christmas Dinner",
+  "intro": "Turkey, ham, stuffing and gravy: a big, easy-to-read \"Christmas Dinner\" word search for seniors, memory care groups and holiday parties. One puzzle per page with the solution."
+ },
+ {
+  "key": "sudoku-easy-6",
+  "book": null,
+  "slug": "easy-sudoku-large-print-printable-6",
+  "puzzle_title": "Easy Sudoku 6",
+  "pdf": "free-large-print-sudoku-easy-6.pdf",
+  "sudoku": true,
+  "level": "Easy",
+  "title": "Easy Sudoku Large Print #6: Free Printable with Answers",
+  "h1": "Easy sudoku large print #6",
+  "intro": "A sixth easy sudoku with big numbers for beginners and seniors: one puzzle per page with the solution."
+ },
+ {
+  "key": "winter-9",
+  "book": "winter",
+  "slug": "winter-sports-word-search",
+  "puzzle_title": "Winter Sports",
+  "pdf": "free-large-print-winter-9-word-search.pdf",
+  "title": "Free Printable Large Print Winter Word Search: Winter Sports",
+  "h1": "Free large-print winter word search: Winter Sports",
+  "intro": "Hockey, curling, skiing and the luge: a big, easy-to-read \"Winter Sports\" word search for seniors, memory care groups and snow-day activities. One puzzle per page with the solution."
+ },
+ {
+  "key": "sudoku-hard-4",
+  "book": null,
+  "slug": "hard-sudoku-printable-large-print-4",
+  "puzzle_title": "Hard Sudoku 4",
+  "pdf": "free-large-print-sudoku-hard-4.pdf",
+  "sudoku": true,
+  "level": "Hard",
+  "title": "Hard Sudoku Large Print #4: Free Printable with Answers",
+  "h1": "Hard sudoku large print #4",
+  "intro": "A fourth hard sudoku in extra-large print for experienced solvers: one puzzle per page with the solution."
+ },
+ {
+  "key": "christmas-10",
+  "book": "christmas",
+  "slug": "christmas-sweet-treats-word-search",
+  "puzzle_title": "Sweet Treats",
+  "pdf": "free-large-print-christmas-10-word-search.pdf",
+  "title": "Free Printable Large Print Christmas Word Search: Sweet Treats",
+  "h1": "Free large-print Christmas word search: Sweet Treats",
+  "intro": "Candy canes, toffee, peppermint and marzipan: a big, easy-to-read \"Sweet Treats\" Christmas word search for seniors, memory care groups and holiday parties. One puzzle per page with the solution."
+ },
+ {
+  "key": "sudoku-medium-5",
+  "book": null,
+  "slug": "medium-sudoku-printable-large-print-5",
+  "puzzle_title": "Medium Sudoku 5",
+  "pdf": "free-large-print-sudoku-medium-5.pdf",
+  "sudoku": true,
+  "level": "Medium",
+  "title": "Medium Sudoku Large Print #5: Free Printable with Answers",
+  "h1": "Medium sudoku large print #5",
+  "intro": "A fifth free medium sudoku in extra-large print with thick box lines. One puzzle per page with the solution."
+ },
+ {
+  "key": "winter-10",
+  "book": "winter",
+  "slug": "winter-ice-fishing-word-search",
+  "puzzle_title": "Ice Fishing",
+  "pdf": "free-large-print-winter-10-word-search.pdf",
+  "title": "Free Printable Large Print Winter Word Search: Ice Fishing",
+  "h1": "Free large-print winter word search: Ice Fishing",
+  "intro": "Augers, shanties, walleye and perch: a big, easy-to-read \"Ice Fishing\" winter word search for seniors, memory care groups and cabin-season reminiscing. One puzzle per page with the solution."
+ },
+ {
+  "key": "sudoku-easy-7",
+  "book": null,
+  "slug": "easy-sudoku-large-print-printable-7",
+  "puzzle_title": "Easy Sudoku 7",
+  "pdf": "free-large-print-sudoku-easy-7.pdf",
+  "sudoku": true,
+  "level": "Easy",
+  "title": "Easy Sudoku Large Print #7: Free Printable with Answers",
+  "h1": "Easy sudoku large print #7",
+  "intro": "A seventh easy sudoku with big numbers for beginners and seniors: one puzzle per page with the solution."
  }
 ]
