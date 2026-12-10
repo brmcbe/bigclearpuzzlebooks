@@ -602,5 +602,49 @@
   "title": "Easy Sudoku Large Print #7: Free Printable with Answers",
   "h1": "Easy sudoku large print #7",
   "intro": "A seventh easy sudoku with big numbers for beginners and seniors: one puzzle per page with the solution."
+ },
+ {
+  "key": "christmas-12",
+  "book": "christmas",
+  "slug": "christmas-going-caroling-word-search",
+  "puzzle_title": "Going Caroling",
+  "pdf": "free-large-print-christmas-12-word-search.pdf",
+  "title": "Free Printable Large Print Christmas Word Search: Going Caroling",
+  "h1": "Free large-print Christmas word search: Going Caroling",
+  "intro": "Carolers, hymnals, harmony and a lantern on the doorstep: a big, easy-to-read \"Going Caroling\" Christmas word search for seniors, memory care groups and holiday sing-alongs. One puzzle per page with the solution."
+ },
+ {
+  "key": "sudoku-easy-8",
+  "book": null,
+  "slug": "easy-sudoku-large-print-printable-8",
+  "puzzle_title": "Easy Sudoku 8",
+  "pdf": "free-large-print-sudoku-easy-8.pdf",
+  "sudoku": true,
+  "level": "Easy",
+  "title": "Easy Sudoku Large Print #8: Free Printable with Answers",
+  "h1": "Easy sudoku large print #8",
+  "intro": "An eighth easy sudoku with big numbers for beginners and seniors: one puzzle per page with the solution."
+ },
+ {
+  "key": "winter-11",
+  "book": "winter",
+  "slug": "winter-by-the-fire-word-search",
+  "puzzle_title": "By the Fire",
+  "pdf": "free-large-print-winter-11-word-search.pdf",
+  "title": "Free Printable Large Print Winter Word Search: By the Fire",
+  "h1": "Free large-print winter word search: By the Fire",
+  "intro": "Embers, kindling, a rocker and a warm blanket: a big, easy-to-read \"By the Fire\" winter word search for seniors, memory care groups and cozy afternoons. One puzzle per page with the solution."
+ },
+ {
+  "key": "sudoku-hard-5",
+  "book": null,
+  "slug": "hard-sudoku-printable-large-print-5",
+  "puzzle_title": "Hard Sudoku 5",
+  "pdf": "free-large-print-sudoku-hard-5.pdf",
+  "sudoku": true,
+  "level": "Hard",
+  "title": "Hard Sudoku Large Print #5: Free Printable with Answers",
+  "h1": "Hard sudoku large print #5",
+  "intro": "A fifth hard sudoku in extra-large print for experienced solvers: one puzzle per page with the solution."
  }
 ]

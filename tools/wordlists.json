@@ -630,5 +630,33 @@
   "HEATER",
   "LINE",
   "TROUT"
+ ],
+ "christmas-12": [
+  "CAROLERS",
+  "HYMNAL",
+  "SING",
+  "HARMONY",
+  "LANTERN",
+  "SCARF",
+  "DOORSTEP",
+  "CHOIR",
+  "MELODY",
+  "TENOR",
+  "ALTO",
+  "SOPRANO"
+ ],
+ "winter-11": [
+  "HEARTH",
+  "LOGS",
+  "KINDLING",
+  "EMBERS",
+  "FLAMES",
+  "SPARKS",
+  "POKER",
+  "WOODPILE",
+  "CRACKLE",
+  "GLOW",
+  "BLANKET",
+  "ROCKER"
  ]
 }
