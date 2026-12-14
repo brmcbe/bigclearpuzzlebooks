@@ -658,5 +658,33 @@
   "GLOW",
   "BLANKET",
   "ROCKER"
+ ],
+ "christmas-11": [
+  "COCOA",
+  "EGGNOG",
+  "CIDER",
+  "COFFEE",
+  "TEA",
+  "WASSAIL",
+  "MARSHMALLOW",
+  "WHIPPED CREAM",
+  "CINNAMON STICK",
+  "MUG",
+  "KETTLE",
+  "PUNCH"
+ ],
+ "winter-12": [
+  "QUILT",
+  "AFGHAN",
+  "SLIPPERS",
+  "ROBE",
+  "PILLOW",
+  "CANDLE",
+  "PUZZLE",
+  "BOOK",
+  "NAP",
+  "RECLINER",
+  "RADIATOR",
+  "KNITTING"
  ]
 }
