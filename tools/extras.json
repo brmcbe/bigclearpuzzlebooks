@@ -690,5 +690,44 @@
   "title": "Medium Sudoku Large Print #6: Free Printable with Answers",
   "h1": "Medium sudoku large print #6",
   "intro": "A sixth free medium sudoku in extra-large print with thick box lines. One puzzle per page with the solution."
+ },
+ {
+  "key": "valentine-1",
+  "book": "nostalgia",
+  "slug": "valentines-day-word-search-for-seniors",
+  "puzzle_title": "Be My Valentine",
+  "pdf": "free-large-print-valentine-1-word-search.pdf",
+  "title": "Free Printable Large Print Valentine's Day Word Search for Seniors: Be My Valentine",
+  "h1": "Free large-print Valentine's word search: Be My Valentine",
+  "intro": "A big, easy-to-read \"Be My Valentine\" puzzle for Valentine's Day: senior centers, memory care groups, classrooms and family visits.",
+  "seasonal": true,
+  "season": "valentine",
+  "theme": "valentine-free"
+ },
+ {
+  "key": "valentine-2",
+  "book": "nostalgia",
+  "slug": "love-letters-valentine-word-search",
+  "puzzle_title": "Love Letters",
+  "pdf": "free-large-print-valentine-2-word-search.pdf",
+  "title": "Free Printable Large Print Valentine's Day Word Search for Seniors: Love Letters",
+  "h1": "Free large-print Valentine's word search: Love Letters",
+  "intro": "A big, easy-to-read \"Love Letters\" puzzle for Valentine's Day: senior centers, memory care groups, classrooms and family visits.",
+  "seasonal": true,
+  "season": "valentine",
+  "theme": "valentine-free"
+ },
+ {
+  "key": "valentine-3",
+  "book": "nostalgia",
+  "slug": "sweethearts-dance-valentine-word-search",
+  "puzzle_title": "Sweethearts Dance",
+  "pdf": "free-large-print-valentine-3-word-search.pdf",
+  "title": "Free Printable Large Print Valentine's Day Word Search for Seniors: Sweethearts Dance",
+  "h1": "Free large-print Valentine's word search: Sweethearts Dance",
+  "intro": "A big, easy-to-read \"Sweethearts Dance\" puzzle for Valentine's Day: senior centers, memory care groups, classrooms and family visits.",
+  "seasonal": true,
+  "season": "valentine",
+  "theme": "valentine-free"
  }
 ]

@@ -686,5 +686,47 @@
   "RECLINER",
   "RADIATOR",
   "KNITTING"
+ ],
+ "valentine-1": [
+  "SWEETHEART",
+  "VALENTINE",
+  "CUPID",
+  "ARROW",
+  "ROSES",
+  "CHOCOLATES",
+  "CANDY HEARTS",
+  "LACE",
+  "RIBBON",
+  "CARDS",
+  "KISSES",
+  "HUGS"
+ ],
+ "valentine-2": [
+  "DEAR",
+  "DARLING",
+  "ENVELOPE",
+  "STAMP",
+  "POSTMAN",
+  "PERFUME",
+  "POEM",
+  "SECRET",
+  "ADMIRER",
+  "FOREVER",
+  "YOURS TRULY",
+  "WITH LOVE"
+ ],
+ "valentine-3": [
+  "DANCE",
+  "CORSAGE",
+  "BOUQUET",
+  "SLOW WALTZ",
+  "BAND",
+  "PUNCH",
+  "DRESS",
+  "TUXEDO",
+  "DATE",
+  "COUPLE",
+  "MOONLIGHT",
+  "ROMANCE"
  ]
 }
