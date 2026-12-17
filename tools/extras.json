@@ -729,5 +729,49 @@
   "seasonal": true,
   "season": "valentine",
   "theme": "valentine-free"
+ },
+ {
+  "key": "christmas-18",
+  "book": "christmas",
+  "slug": "christmas-eve-word-search",
+  "puzzle_title": "Christmas Eve",
+  "pdf": "free-large-print-christmas-18-word-search.pdf",
+  "title": "Free Printable Large Print Christmas Word Search: Christmas Eve",
+  "h1": "Free large-print Christmas word search: Christmas Eve",
+  "intro": "Candlelight, carols, pajamas and cookies by the fireside: a big, easy-to-read \"Christmas Eve\" word search for seniors, memory care groups and family visits. One puzzle per page with the solution."
+ },
+ {
+  "key": "sudoku-easy-10",
+  "book": null,
+  "slug": "easy-sudoku-large-print-printable-10",
+  "puzzle_title": "Easy Sudoku 10",
+  "pdf": "free-large-print-sudoku-easy-10.pdf",
+  "sudoku": true,
+  "level": "Easy",
+  "title": "Easy Sudoku Large Print #10: Free Printable with Answers",
+  "h1": "Easy sudoku large print #10",
+  "intro": "A tenth easy sudoku with big numbers for beginners and seniors: one puzzle per page with the solution."
+ },
+ {
+  "key": "winter-13",
+  "book": "winter",
+  "slug": "winter-birds-word-search",
+  "puzzle_title": "Winter Birds",
+  "pdf": "free-large-print-winter-13-word-search.pdf",
+  "title": "Free Printable Large Print Winter Word Search: Winter Birds",
+  "h1": "Free large-print winter word search: Winter Birds",
+  "intro": "Cardinals, chickadees, juncos and a busy feeder: a big, easy-to-read \"Winter Birds\" word search for seniors, bird lovers and memory care groups. One puzzle per page with the solution."
+ },
+ {
+  "key": "sudoku-hard-6",
+  "book": null,
+  "slug": "hard-sudoku-printable-large-print-6",
+  "puzzle_title": "Hard Sudoku 6",
+  "pdf": "free-large-print-sudoku-hard-6.pdf",
+  "sudoku": true,
+  "level": "Hard",
+  "title": "Hard Sudoku Large Print #6: Free Printable with Answers",
+  "h1": "Hard sudoku large print #6",
+  "intro": "A sixth hard sudoku in extra-large print for experienced solvers: one puzzle per page with the solution."
  }
 ]

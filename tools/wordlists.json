@@ -728,5 +728,33 @@
   "COUPLE",
   "MOONLIGHT",
   "ROMANCE"
+ ],
+ "christmas-18": [
+  "MIDNIGHT",
+  "CANDLELIGHT",
+  "SERVICE",
+  "CHURCH",
+  "FAMILY",
+  "FIRESIDE",
+  "STORYBOOK",
+  "PAJAMAS",
+  "MILK",
+  "COOKIES",
+  "CAROLS",
+  "WAITING"
+ ],
+ "winter-13": [
+  "CARDINAL",
+  "CHICKADEE",
+  "BLUE JAY",
+  "JUNCO",
+  "NUTHATCH",
+  "TITMOUSE",
+  "WOODPECKER",
+  "SNOW BUNTING",
+  "OWL",
+  "FINCH",
+  "SPARROW",
+  "FEEDER"
  ]
 }
