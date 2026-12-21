@@ -756,5 +756,33 @@
   "FINCH",
   "SPARROW",
   "FEEDER"
+ ],
+ "winter-14": [
+  "BEAR",
+  "DEER",
+  "FOX",
+  "RABBIT",
+  "MOOSE",
+  "ELK",
+  "OTTER",
+  "SQUIRREL",
+  "WOLF",
+  "OWL",
+  "CHIPMUNK",
+  "BEAVER"
+ ],
+ "winter-16": [
+  "NO SCHOOL",
+  "PLOW",
+  "SHOVEL",
+  "SNOWMAN",
+  "SLEDDING",
+  "SNOW FORT",
+  "SNOWBALL",
+  "MITTENS",
+  "COCOA",
+  "RADIO",
+  "CLOSINGS",
+  "DRIFTS"
  ]
 }
