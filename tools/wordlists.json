@@ -784,5 +784,33 @@
   "RADIO",
   "CLOSINGS",
   "DRIFTS"
+ ],
+ "winter-15": [
+  "DEN",
+  "CAVE",
+  "BURROW",
+  "SLEEP",
+  "NEST",
+  "HOLLOW",
+  "FAT STORES",
+  "GROUNDHOG",
+  "CHIPMUNK",
+  "BAT",
+  "TOAD",
+  "TURTLE"
+ ],
+ "winter-17": [
+  "SHOVEL",
+  "SNOWBLOWER",
+  "SALT",
+  "SAND",
+  "DRIVEWAY",
+  "SIDEWALK",
+  "PORCH",
+  "STEPS",
+  "PLOW",
+  "BACKACHE",
+  "ICE MELT",
+  "SCRAPER"
  ]
 }
