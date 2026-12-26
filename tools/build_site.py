@@ -984,11 +984,13 @@ H_TILES = (f'<a class="tile" href="/word-search/"><img src="/img/cover-christmas
            f'<span><b>Word Search</b>7 themed books, 50 puzzles each<br>{WS_N} free printables<em>Browse word searches →</em></span></a>'
            f'<a class="tile" href="/sudoku/"><img src="/img/cover-sudoku-1.jpg" alt="Large print sudoku books" width="340" height="440">'
            f'<span><b>Sudoku</b>7 books, Easy to Hard, 100 puzzles each<br>{len(sd_extras)} free printables<em>Browse sudoku →</em></span></a>')
-_cw = [x for x in ws_extras if x["book"] in ("christmas", "winter")][::-1][:4]
-H_SEASON = (f'<h2 id="christmas-winter">Christmas & Winter</h2><p>Big, cozy holiday and snow-day puzzles to print for parties, '
-            f'December activity hours and long winter afternoons.</p><div class="grid">{card("christmas")}{card("winter")}{"".join(xcard(x) for x in _cw)}</div>'
-            f'<p><a class="btn alt" href="/word-search/#christmas">More Christmas</a><a class="btn alt" href="/word-search/#winter">More winter</a>'
-            + (f'<a class="btn alt" href="/word-search/#new-year">New Year\'s puzzles</a>' if ny_extras else "") + '</p>')
+_cw = [x for x in ws_extras if x["book"] == "winter"][::-1][:3]
+H_SEASON = (f'<h2 id="winter-new-year">Winter & New Year\'s</h2><p>Big, cozy puzzles for New Year\'s parties, January activity hours and long winter afternoons.</p>'
+            f'<div class="grid">{card("winter")}{"".join(xcard(x) for x in ny_extras)}{"".join(xcard(x) for x in _cw)}</div>'
+            f'<p><a class="btn alt" href="/word-search/#winter">More winter</a>'
+            + (f'<a class="btn alt" href="/word-search/#new-year">New Year\'s puzzles</a>' if ny_extras else "")
+            + (f'<a class="btn alt" href="/word-search/#valentine">Valentine\'s Day</a>' if val_extras else "")
+            + '<a class="btn alt" href="/january-activities-for-seniors/">January activity ideas</a></p>')
 H_WS = (f'<h2>Free word searches</h2><div class="grid">{"".join(card(o) for o in ORDER[:6])}</div>'
         f'<p><a class="btn alt" href="/word-search/">See all {WS_N} free word searches</a></p>')
 H_SD = (f'<h2>Free sudoku</h2><div class="grid">{"".join(xcard(x) for x in sd_extras[:3])}</div>'
