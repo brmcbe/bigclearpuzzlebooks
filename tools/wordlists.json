@@ -812,5 +812,31 @@
   "BACKACHE",
   "ICE MELT",
   "SCRAPER"
+ ],
+ "winter-23": [
+  "HEARTS",
+  "ROSES",
+  "CANDY",
+  "CARDS",
+  "CUPID",
+  "LACE",
+  "CHOCOLATE",
+  "SWEETHEART",
+  "VALENTINE",
+  "RED",
+  "PINK",
+  "LOVE"
+ ],
+ "winter-22": [
+  "DECEMBER",
+  "JANUARY",
+  "FEBRUARY",
+  "SOLSTICE",
+  "CALENDAR",
+  "LEAP DAY",
+  "GROUNDHOG",
+  "CANDLEMAS",
+  "SHORT DAYS",
+  "COLD SNAP"
  ]
 }
