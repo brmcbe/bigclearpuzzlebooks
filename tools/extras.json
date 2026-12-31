@@ -905,5 +905,49 @@
   "title": "Medium Sudoku Large Print #8: Free Printable with Answers",
   "h1": "Medium sudoku large print #8",
   "intro": "An eighth medium sudoku in extra-large print for solvers ready for a step up: one puzzle per page with the solution."
+ },
+ {
+  "key": "winter-46",
+  "book": "winter",
+  "slug": "new-year-fresh-start-word-search-large-print",
+  "puzzle_title": "A Fresh Start",
+  "pdf": "free-large-print-winter-46-word-search.pdf",
+  "title": "Free Printable Large Print New Year Word Search: A Fresh Start",
+  "h1": "Free large-print New Year word search: A Fresh Start",
+  "intro": "Calendar, goals, journal, planner and resolution: a big, easy-to-read \"A Fresh Start\" word search for seniors, memory care groups and New Year activity calendars. One puzzle per page with the solution."
+ },
+ {
+  "key": "winter-44",
+  "book": "winter",
+  "slug": "groundhog-day-word-search-large-print",
+  "puzzle_title": "Groundhog Day",
+  "pdf": "free-large-print-winter-44-word-search.pdf",
+  "title": "Free Printable Large Print Groundhog Day Word Search",
+  "h1": "Free large-print Groundhog Day word search",
+  "intro": "Groundhog, shadow, burrow, prediction and six weeks: a big, easy-to-read \"Groundhog Day\" word search for seniors, memory care groups and February 2 activity calendars. One puzzle per page with the solution."
+ },
+ {
+  "key": "sudoku-easy-14",
+  "book": null,
+  "slug": "easy-sudoku-large-print-printable-14",
+  "puzzle_title": "Easy Sudoku 14",
+  "pdf": "free-large-print-sudoku-easy-14.pdf",
+  "sudoku": true,
+  "level": "Easy",
+  "title": "Easy Sudoku Large Print #14: Free Printable with Answers",
+  "h1": "Easy sudoku large print #14",
+  "intro": "A fourteenth easy sudoku with big numbers for beginners and seniors: one puzzle per page with the solution."
+ },
+ {
+  "key": "sudoku-hard-8",
+  "book": null,
+  "slug": "hard-sudoku-printable-large-print-8",
+  "puzzle_title": "Hard Sudoku 8",
+  "pdf": "free-large-print-sudoku-hard-8.pdf",
+  "sudoku": true,
+  "level": "Hard",
+  "title": "Hard Sudoku Large Print #8: Free Printable with Answers",
+  "h1": "Hard sudoku large print #8",
+  "intro": "An eighth hard sudoku in extra-large print for experienced solvers: one puzzle per page with the solution."
  }
 ]
